@@ -1,0 +1,40 @@
+/* Print Itinerary Stylesheet */
+@media print {
+  @page { margin: 1.4cm; }
+
+  body {
+    background: #FFFFFF !important;
+    color: #000000 !important;
+    font-size: 11pt;
+  }
+
+  .app-header,
+  .app-sidebar,
+  .mobile-bottom-nav,
+  .sidebar-backdrop,
+  .page-actions,
+  .filter-bar,
+  .activity-actions,
+  .toast-container,
+  .modal-overlay,
+  .no-print {
+    display: none !important;
+  }
+
+  .app-body { display: block !important; }
+  .main-workspace { padding: 0 !important; max-width: 100% !important; }
+
+  .card,
+  .day-group,
+  .activity-card,
+  .stat-card {
+    box-shadow: none !important;
+    border: 1px solid #CBD5E1 !important;
+    background: #FFFFFF !important;
+    color: #000000 !important;
+    break-inside: avoid;
+  }
+
+  .day-group { margin-bottom: 14pt; }
+  .progress-fill { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+}
