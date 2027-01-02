@@ -1,3 +1,5 @@
+https://pikachu2905.github.io/web-dev-102.github.io/
+
 # TripWise — Smart Travel Planner
 
 TripWise is a single-page, data-driven travel planning web application built with **HTML5, CSS3, and vanilla JavaScript**. It combines live remote API data (geocoding, real-time weather, 7-day forecasts, and currency exchange rates) with persistent user-created trips, day-wise itineraries, and budget analytics stored in `LocalStorage`.
